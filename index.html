@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toy Problems - All in One</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>JavaScript Toy Problems</h1>
+
+  <!-- Challenge 1 -->
+  <div class="challenge">
+    <h2>Challenge 1: Student Grade Generator</h2>
+    <label>Enter Marks (0 - 100):</label>
+    <input type="number" id="marksInput" min="0" max="100">
+    <button onclick="runGrade()">Get Grade</button>
+    <div class="output" id="gradeOutput"></div>
+  </div>
+
+  <!-- Challenge 2 -->
+  <div class="challenge">
+    <h2>Challenge 2: Speed Detector</h2>
+    <label>Enter Speed (km/h):</label>
+    <input type="number" id="speedInput">
+    <button onclick="runSpeed()">Check Speed</button>
+    <div class="output" id="speedOutput"></div>
+  </div>
+
+  <!-- Challenge 3 -->
+  <div class="challenge">
+    <h2>Challenge 3: Net Salary Calculator</h2>
+    <label>Basic Salary:</label>
+    <input type="number" id="basicSalaryInput">
+    <label>Benefits:</label>
+    <input type="number" id="benefitsInput">
+    <button onclick="runSalary()">Calculate Net Salary</button>
+    <div class="output" id="salaryOutput"></div>
+  </div>
+
+  <!-- Link external JS -->
+  <script src="index.js"></script>
+</body>
+</html>
